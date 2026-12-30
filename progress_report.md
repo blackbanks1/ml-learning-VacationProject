@@ -105,11 +105,11 @@ DATES: -21th,monday,december,
 
   The whole screenshot folder serves as proof over 20 screenshots.
 
-  1.screenshots/split-test.png: Shows the split & test codes and phase.
+  1.screenshots/TrainingPhase/split-test.png: Shows the split & test codes and phase.
 
-  2.screenshots/Training-model.png: Shows while i was training the model.
+  2.screenshots/TrainingPhase/Trainingmodel1.png: Shows the process of training the model.
 
-  3.screenshots/accuracy-results: Shows the results of the model prediction including accuracy,precision and recall.
+  3.screenshots/TrainingPhase/accuracy-results: Shows the results of the model prediction including accuracy,precision and recall.
 
 
 
